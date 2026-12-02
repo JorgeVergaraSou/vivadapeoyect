@@ -117,8 +117,12 @@
   <ul>
     <li><strong>Internet (INTERNET) y estado de la red (ACCESS_NETWORK_STATE):</strong> los usan ML Kit y los anuncios, no la app directamente.</li>
     <li><strong>Identificador de publicidad (AD_ID):</strong> el permiso de identificador de publicidad de Google.</li>
+    <li><strong>Identificador de publicidad de Ad Services (ACCESS_ADSERVICES_AD_ID):</strong> lo declara por defecto la biblioteca de anuncios (Google AdMob). Permite usar el identificador de publicidad a través de las funciones de publicidad de Android; ese identificador es único por dispositivo, tú puedes restablecerlo y sirve para publicidad. No da acceso a tus archivos, contactos ni ubicación precisa.</li>
+    <li><strong>Medición de anuncios de Ad Services (ACCESS_ADSERVICES_ATTRIBUTION):</strong> lo declara por defecto la biblioteca de anuncios (Google AdMob). Permite usar la función de Android para medir el resultado de los anuncios (atribución y conversiones) sin depender de identificadores entre apps. No da acceso a tus archivos, contactos ni ubicación precisa.</li>
+    <li><strong>Temas de interés de Ad Services (ACCESS_ADSERVICES_TOPICS):</strong> lo declara por defecto la biblioteca de anuncios (Google AdMob). Permite usar la función de Android que deduce en tu dispositivo temas de interés generales, a partir de las apps que usas, para que las plataformas de anuncios decidan qué anuncios son relevantes. No da acceso a tus archivos, contactos ni ubicación precisa.</li>
     <li><strong>Facturación de Google Play (com.android.vending.BILLING):</strong> la app lo usa para que Google Play pueda consultar y procesar la compra opcional «Quitar anuncios». No da acceso a tus archivos, contactos ni datos personales.</li>
     <li><strong>Escribir en el almacenamiento (WRITE_EXTERNAL_STORAGE):</strong> solo en Android 9 o anterior, para guardar stickers en la galería.</li>
+    <li><strong>Permiso interno de la app (com.vivada.stickermaker.DYNAMIC_<wbr>RECEIVER_<wbr>NOT_<wbr>EXPORTED_<wbr>PERMISSION):</strong> es un permiso propio de la app, de nivel «signature»: Android solo lo concede a aplicaciones firmadas con el mismo certificado que la app, sin pedirte nada. Sirve para limitar el acceso a componentes internos de la app y no da acceso a datos del usuario.</li>
   </ul>
   <p>La app no pide acceso a la cámara, el micrófono, la ubicación ni los contactos, ni permiso de lectura de la galería: usa los selectores del sistema.</p>
 
